@@ -10,22 +10,31 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
     <style>
-        .cursive-letter {
+        .tall-letter {
             font-family: "Anton", cursive;
             font-weight: 600;
             font-style: normal;
         }
+
+        .container {
+            @media screen and (min-width: 400px) {
+                max-width: 85%;
+            }
+        }
+
+        .container {
+            @media screen and (min-width: 700px) {
+                max-width: 75%;
+            }
+        }
     </style>
 </head>
 
-<body class="bg-blue-950">
+<body class="bg-gray-950">
     <nav class="z-20 h-20 w-full fixed top-0">
         <ul class="flex h-full justify-center items-center gap-4">
             <li>
                 <a href="#" class="text-white font-bold">Início</a>
-            </li>
-            <li>
-                <a href="#" class="text-white font-bold">Sobre mim</a>
             </li>
             <li>
                 <a href="#" class="text-white font-bold">Projetos</a>
@@ -36,17 +45,74 @@
         </ul>
     </nav>
     <header class="relative z-10 h-screen w-full bg-[url(/imgs/fund.jpg)] bg-no-repeat bg-cover bg-center">
-       <div class="absolute inset-0 bg-black/40"></div>
-       <div class="relative z-10 flex flex-col justify-center items-center h-screen">
-           <h1 class="cursive-letter text-white text-9xl">
-               NEEMIAS ALVES
-          </h1>
-          <h3 class="text-blue-200 text-3xl">
-           Arquitetura e engenharia
-          </h3>
-       </div>
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 flex flex-col justify-center h-screen px-5">
+            <h1 class="tall-letter text-white text-8xl md:text-9xl text-wrap sm:text-center">
+                NEEMIAS ALVES
+            </h1>
+            <h3 class="text-blue-200 sm:text-3xl font-bold sm:text-center">
+                Arquitetura e engenharia
+            </h3>
+        </div>
     </header>
-    <main></main>
+    <main class="container mx-auto">
+        <section class="min-h-screen p-5 flex">
+            <div class="w-full my-auto">
+                <h2 class="text-blue-200 tall-letter text-6xl mb-6">Sobre mim</h2>
+                <p class="text-white text-2xl">
+                    Sou uma pessoa comprometida, em constante aprendizado e motivada a crescer profissionalmente na área
+                    de arquitetura, sempre buscando alinhar técnica, responsabilidade e qualidade em cada projeto
+                    desenvolvido.
+                </p>
+            </div>
+        </section>
+
+        <section class="min-h-screen p-5 flex">
+            <div class="w-full my-auto">
+                <h2 class="text-blue-200 tall-letter text-6xl mb-6">Quem sou?</h2>
+                <p class="text-white text-2xl mb-5">
+                    Meu nome é Neemias, tenho 18 anos e sou um profissional em início de carreira na área de arquitetura
+                    e construção civil, com foco em desenvolvimento de projetos arquitetônicos.
+                </p>
+                <p class="text-white text-2xl">
+                    Atualmente, sou técnico em Edificações em formação, o que me proporciona uma base sólida em leitura
+                    de projetos, normas técnicas, sistemas construtivos e planejamento de obras.
+                </p>
+            </div>
+        </section>
+
+        <section class="min-h-screen p-5 flex">
+            <div class="w-full my-auto">
+                <h2 class="text-blue-200 tall-letter text-6xl mb-6">Experiência</h2>
+                <p class="text-white text-2xl">
+                    Ao longo da minha formação, já tive a oportunidade de desenvolver projetos destinados à Caixa
+                    Econômica Federal, experiência que contribuiu significativamente para o meu amadurecimento
+                    profissional, especialmente no que se refere ao atendimento de exigências técnicas, padronizações e
+                    responsabilidade projetual.
+                </p>
+            </div>
+        </section>
+
+        <section class="min-h-screen p-5 flex">
+            <div class="w-full my-auto">
+                <h2 class="text-blue-200 tall-letter text-6xl mb-6">Ferramentas</h2>
+                <p class="text-white text-2xl mb-5">
+                    Utilizo o software Revit como principal ferramenta para a elaboração dos meus projetos, aplicando
+                    conceitos de modelagem da informação da construção (BIM).
+                </p>
+                <p class="text-white text-2xl mb-5">
+                    Tenho me dedicado continuamente ao aperfeiçoamento como projetista de arquitetura, buscando evolução
+                    técnica, precisão nos detalhes e organização do processo projetual.
+                </p>
+                <p class="text-white text-2xl">
+                    Sou projetista de arquitetura especializado em renderização arquitetônica com Inteligência
+                    Artificial, criando imagens realistas, detalhadas e produzidas com maior agilidade para apresentar
+                    projetos com alto impacto visual.
+                </p>
+            </div>
+        </section>
+
+    </main>
     <footer></footer>
 </body>
 
